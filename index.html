@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b2d">
+  <title>Operation: Christmas Surprise 🎄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="brand">🎄 Operation: Christmas Surprise</div>
+    <button class="music-toggle" id="musicToggle" type="button">♫ Music: Off</button>
+  </header>
+
+  <main>
+    <section class="screen active" id="welcome">
+      <div class="hero-card">
+        <div class="eyebrow">A SPECIAL CHRISTMAS EDITION</div>
+        <div class="gift" aria-hidden="true">🎁</div>
+        <h1>A Little Surprise<br><span>Just For You!</span></h1>
+        <p class="intro">Hey Mr. Busy! 👀 Someone from Mumbai has secretly planned something for you. A few surprises, some unexpected questions, a little mischief and maybe a few reasons to smile.</p>
+        <p class="question">Ready to find out what's inside?</p>
+        <button class="primary" data-go="hug" type="button">UNWRAP YOUR SURPRISE 🎁</button>
+        <div class="tiny-note">A little piece of Mumbai, delivered to Ahmedabad.</div>
+      </div>
+    </section>
+
+    <section class="screen" id="hug">
+      <div class="content-card">
+        <div class="eyebrow">SPECIAL DELIVERY FROM MUMBAI</div>
+        <h2>Your Hug & Kiss Station 🤗</h2>
+        <p class="lead">Since teleportation is still not available, please accept these digital deliveries.</p>
+        <div class="delivery-emoji" id="deliveryEmoji">🤗</div>
+        <div class="button-row">
+          <button class="primary" id="hugButton">Send me a hug</button>
+          <button class="secondary" id="kissButton">Send me a kiss 😘</button>
+        </div>
+        <p class="message" id="deliveryMessage">Choose your delivery, Mr. Auditor.</p>
+        <div class="audio-list">
+          <div class="audio-item"><span>🎙️ Virtual hug voice note</span><audio controls id="hugAudio"></audio></div>
+          <div class="audio-item"><span>💋 Virtual kiss voice note</span><audio controls id="kissAudio"></audio></div>
+        </div>
+        <button class="text-button" data-go="questions">Next: your question round →</button>
+      </div>
+    </section>
+
+    <section class="screen" id="questions">
+      <div class="content-card">
+        <div class="eyebrow">PLEASE ANSWER CAREFULLY</div>
+        <h2>Mr. Auditor's Question Round 🧐</h2>
+        <p class="lead">Your answers may be reviewed by the Mumbai department.</p>
+        <div class="question-card">
+          <div class="question-number" id="questionNumber">QUESTION 1</div>
+          <h3 id="questionText">When are you taking me on a proper date?</h3>
+          <div class="button-row">
+            <button class="primary" id="yesButton">YES, obviously 😎</button>
+            <button class="secondary" id="noButton">NO 🙄</button>
+          </div>
+          <p class="message" id="answerMessage">Choose wisely. The auditor is watching.</p>
+          <button class="text-button hidden" id="nextQuestion">Next question →</button>
+        </div>
+        <button class="text-button" data-go="memories">Skip to memories →</button>
+      </div>
+    </section>
+
+    <section class="screen" id="memories">
+      <div class="content-card wide">
+        <div class="eyebrow">A FEW MOMENTS WORTH KEEPING</div>
+        <h2>Our Little Memory Corner 📸</h2>
+        <p class="lead">A little timeline of us — from our first meet to our ninth. We missed taking a picture on the fourth meet, but that memory is still ours. ❤️</p>
+        <div class="gallery" id="gallery">
+          <figure class="memory-photo"><img src="photos/meet-01.webp" alt="Our first meet"><figcaption><b>Our 1st meet</b><span>The beginning of a lovely little story. ❤️</span></figcaption></figure>
+          <figure class="memory-photo"><img src="photos/meet-02.webp" alt="Our second meet"><figcaption><b>Our 2nd meet</b><span>A little closer, a little sweeter. 💋</span></figcaption></figure>
+          <figure class="memory-photo"><img src="photos/meet-03.webp" alt="Our third meet"><figcaption><b>Our 3rd meet</b><span>Another memory worth keeping. ✨</span></figcaption></figure>
+          <figure class="memory-photo"><img src="photos/meet-05.webp" alt="Our fifth meet"><figcaption><b>Our 5th meet</b><span>Picking up right where we left off. 🥰</span></figcaption></figure>
+          <figure class="memory-photo"><img src="photos/meet-06.webp" alt="Our sixth meet"><figcaption><b>Our 6th meet</b><span>One for the memory book. 🤍</span></figcaption></figure>
+          <figure class="memory-photo"><img src="photos/meet-07.webp" alt="Our seventh meet"><figcaption><b>Our 7th meet</b><span>More moments, more smiles. 😊</span></figcaption></figure>
+          <figure class="memory-photo"><img src="photos/meet-08.webp" alt="Our eighth meet"><figcaption><b>Our 8th meet</b><span>A celebration and a favourite memory. 🎉</span></figcaption></figure>
+          <figure class="memory-photo"><img src="photos/meet-09.webp" alt="Our ninth meet"><figcaption><b>Our 9th meet</b><span>And still collecting reasons to smile. ❤️</span></figcaption></figure>
+        </div>
+        <div class="voice-section">
+          <h3>A little voice message from me 🎧</h3>
+          <p>We'll add your recorded messages here later.</p>
+          <div class="audio-list">
+            <div class="audio-item"><span>💌 Missing me?</span><audio controls id="missingAudio"></audio></div>
+            <div class="audio-item"><span>⭐ Need motivation?</span><audio controls id="motivationAudio"></audio></div>
+          </div>
+        </div>
+        <button class="text-button" data-go="mission">One last thing →</button>
+      </div>
+    </section>
+
+    <section class="screen" id="mission">
+      <div class="hero-card final-card">
+        <div class="eyebrow">YOUR OFFICIAL CHRISTMAS MISSION</div>
+        <div class="gift">🎄</div>
+        <h2>Mission Accepted?</h2>
+        <p class="intro">Your mission, should you choose to accept it:</p>
+        <div class="mission-list">
+          <p>☑ Plan one proper date with me.</p>
+          <p>☑ Give me one long, no-rush hug.</p>
+          <p>☑ Make up for all the hugs we're missing.</p>
+          <p>☑ Keep smiling, Mr. Busy. That's an order. 😌</p>
+        </div>
+        <div class="santa-note">
+          <div class="santa-icon">🎅🏻🎄</div>
+          <div class="eyebrow">A SPECIAL CHRISTMAS NOTE FOR MY CUTE SANTA</div>
+          <h3>One tiny pinch for my favourite Gyan-giver! 🤏😂</h3>
+          <p>To my cute Santa: consider this a tiny virtual pinch for all the times you tease me and give me endless gyan. But honestly, I wouldn't want Christmas without you. Sending you the biggest hug from Mumbai! ❤️</p>
+          <p><strong>And listen… my Christmas will be incomplete without your GYAN!</strong> 😂</p>
+          <label for="gyanMessage">Write your Christmas Gyan for me here, Mr. Auditor:</label>
+          <textarea id="gyanMessage" rows="4" placeholder="Dear madam, today's special Christmas gyan is..."></textarea>
+          <button class="secondary" id="copyGyanButton" type="button">Submit your precious Gyan to Mumbai 📩</button>
+          <p class="gyan-hint" id="gyanHint">No escaping this assignment, Mr. Auditor. Mumbai HQ is waiting for your report! 😌</p>
+        </div>
+        <p class="final-line">Merry Christmas! 🎅<br><span>From your favourite person in Mumbai (probably).</span></p>
+        <button class="primary" id="restartButton">Replay the surprise ↻</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made with a little Christmas mischief ✨</footer>
+  <audio id="backgroundMusic" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
